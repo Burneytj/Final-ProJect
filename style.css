@@ -1,7 +1,7 @@
 
 .wrapper {
   margin: 0 auto;
-  width: 760px;
+  max-width: 760px;
   background-color: black;
   border-left: 4px solid #fdfdfd;
   border-right: 4px solid #fdfdfd;
@@ -29,6 +29,7 @@ header p {
    margin-right: 2.4rem;
    padding-top: 40px;
    letter-spacing: 10px;
+   max-width: 760px;
 }
 
 header blockquote {
@@ -300,5 +301,3 @@ footer a:hover {
   line-height: 26px;
 }
 
-/* Media Queries
-===================*/
